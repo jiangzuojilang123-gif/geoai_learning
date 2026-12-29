@@ -1,0 +1,33 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+
+# 遥感影像与矢量数据（体积大，不纳入 Git 版本控制）
+dataset/
+downloaded_s1_rtc/
+downloaded_s2_l2a/
+sar_demo/
+image/
+*.tif
+*.tiff
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.geojson
+*.gpkg
+
+# 模型权重、预测产出与大体积中间文件
+models/
+predictions/
+splits/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.png
