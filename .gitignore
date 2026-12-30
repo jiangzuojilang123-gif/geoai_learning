@@ -6,6 +6,7 @@ __pycache__/
 
 # 遥感影像与矢量数据（体积大，不纳入 Git 版本控制）
 dataset/
+ch06_tiles/
 downloaded_s1_rtc/
 downloaded_s2_l2a/
 sar_demo/
