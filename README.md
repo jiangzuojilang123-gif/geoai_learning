@@ -20,7 +20,7 @@
 | `step03_train_model.py` | 分步脚本 3：6 通道 SAR `UNet + ResNet34` 混合精度训练（`ignore_index=255`） |
 | `step04_predict_eval_vector.py` | 分步脚本 4：验证集批量推理、混淆矩阵评估（OA / Kappa / IoU / F1）、洪涝区矢量化与面积统计 |
 | `split_and_stats.json` | 空间划分下标与训练集 6 通道 SAR 归一化统计参数 |
-| `GeoAI.pptx` | 组会汇报演示文稿 |
+| `GeoAI.pptx` | 演示文稿 |
 
 > 注：大体积遥感影像（`*.tif`）、矢量数据（`*.shp`/`*.geojson`）与模型权重（`*.pth`）已通过 `.gitignore` 过滤，不纳入 Git 仓库。
 
